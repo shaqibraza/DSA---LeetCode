@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0071-simplify-path) |
 | [0981-time-based-key-value-store](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0981-time-based-key-value-store) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Design
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0155-min-stack) |
