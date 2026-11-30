@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0071-simplify-path) |
+| [0394-decode-string](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0394-decode-string) |
 | [0981-time-based-key-value-store](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0981-time-based-key-value-store) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Design
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0206-reverse-linked-list) |
+| [0394-decode-string](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0394-decode-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0232-implement-queue-using-stacks) |
+| [0394-decode-string](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0735-asteroid-collision) |
 | [0853-car-fleet](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0853-car-fleet) |
