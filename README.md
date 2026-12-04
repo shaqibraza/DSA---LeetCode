@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0412-fizz-buzz](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0412-fizz-buzz) |
 | [1201-ugly-number-iii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0071-simplify-path) |
 | [0394-decode-string](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0394-decode-string) |
+| [0412-fizz-buzz](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0412-fizz-buzz) |
 | [0981-time-based-key-value-store](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0981-time-based-key-value-store) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0735-asteroid-collision) |
 | [1929-concatenation-of-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1929-concatenation-of-array) |
