@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1095-find-in-mountain-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1095-find-in-mountain-array) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1929-concatenation-of-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1929-concatenation-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0412-fizz-buzz](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0412-fizz-buzz) |
 | [1201-ugly-number-iii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1201-ugly-number-iii) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3360-stone-removal-game](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
@@ -246,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1201-ugly-number-iii) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -377,4 +382,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0078-subsets) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
