@@ -10,13 +10,10 @@ var combine = function(n, k) {
     function backtrack(start){
         if(path.length === k){
             result.push([...path]);
+            return;
         }
 
         for(let i = start; i <= n; i++){
-            if(path.length > k){
-                return;
-            }
-
             path.push(i);
 
             backtrack(i + 1);
