@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1929-concatenation-of-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1929-concatenation-of-array) |
 | [2256-minimum-average-difference](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0141-linked-list-cycle) |
 | [0208-implement-trie-prefix-tree](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0981-time-based-key-value-store](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0981-time-based-key-value-store) |
+| [2295-replace-elements-in-an-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0735-asteroid-collision) |
 | [1929-concatenation-of-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
