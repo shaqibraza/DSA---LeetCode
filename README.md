@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0047-permutations-ii) |
 | [0074-search-a-2d-matrix](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0047-permutations-ii) |
 | [0658-find-k-closest-elements](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0853-car-fleet](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0853-car-fleet) |
 ## Heap (Priority Queue)
@@ -397,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0090-subsets-ii) |
