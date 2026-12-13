@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0412-fizz-buzz) |
 | [0981-time-based-key-value-store](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0981-time-based-key-value-store) |
+| [1844-replace-all-digits-with-characters](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
