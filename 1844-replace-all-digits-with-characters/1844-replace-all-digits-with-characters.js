@@ -17,5 +17,5 @@ var replaceDigits = function(s) {
         }
     }
 
-    return arr.reduce((acc, str) => acc + str, "");
+    return arr.join("");
 };
