@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0427-construct-quad-tree](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0427-construct-quad-tree) |
 | [0473-matchsticks-to-square](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0473-matchsticks-to-square) |
 | [0622-design-circular-queue](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0622-design-circular-queue) |
+| [0645-set-mismatch](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0682-baseball-game) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0047-permutations-ii) |
+| [0645-set-mismatch](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0853-car-fleet](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0853-car-fleet) |
 ## Heap (Priority Queue)
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0141-linked-list-cycle) |
 | [0208-implement-trie-prefix-tree](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0208-implement-trie-prefix-tree) |
+| [0645-set-mismatch](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0645-set-mismatch) |
 | [0981-time-based-key-value-store](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0981-time-based-key-value-store) |
 | [2295-replace-elements-in-an-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## String
@@ -233,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0473-matchsticks-to-square](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0473-matchsticks-to-square) |
+| [0645-set-mismatch](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0645-set-mismatch) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Pigeonhole Principle
