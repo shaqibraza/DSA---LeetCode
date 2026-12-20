@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1929-concatenation-of-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0901-online-stock-span) |
 | [1441-build-an-array-with-stack-operations](https://github.com/shaqibraza/DSA---LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
+| [2104-sum-of-subarray-ranges](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shaqibraza/DSA---LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bit Manipulation
 |  |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0853-car-fleet](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/shaqibraza/DSA---LeetCode/tree/master/0901-online-stock-span) |
+| [2104-sum-of-subarray-ranges](https://github.com/shaqibraza/DSA---LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Data Stream
 |  |
 | ------- |
